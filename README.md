@@ -42,7 +42,7 @@
 
 ## Установка
 
-1. Скачайте файл **`woodlab_v9.9.9.rbz`** со страницы [Releases](../../releases/latest).
+1. Скачайте файл **[`woodlab_v9.9.9.rbz`](https://github.com/mrplbot/woodlab-sketchup/raw/main/dist/woodlab_v9.9.9.rbz)** (прямая ссылка) или со страницы [Releases](../../releases/latest).
 2. В SketchUp откройте **Расширения → Менеджер расширений** (Extensions → Extension Manager).
 3. Нажмите **Установить расширение** (Install Extension) и выберите скачанный `.rbz`.
 4. Подтвердите установку. Если SketchUp попросит, перезапустите его.
@@ -76,7 +76,7 @@
 
 - `src/` — исходный код расширения (то же, что внутри `.rbz`).
 - `docs/screenshots/` — скриншоты.
-- Готовый к установке файл `.rbz` лежит в [Releases](../../releases/latest).
+- `dist/` — готовый к установке файл `.rbz` (он же в [Releases](../../releases/latest)).
 
 ## История изменений
 
@@ -93,4 +93,4 @@
 
 **WOODLAB** is a free SketchUp extension for designing parametric kitchen cabinets: base, upper and tall cabinets, sink/oven/dishwasher units, 90° and 45° corner cabinets, doors, drawers, shelves and handles, with a live 3D preview. It builds a worktop over the base cabinets and produces production detailing: cut list, edge banding, drilling (confirmat, cam, dowels, shelf pins), hardware list and assembly plan, exported to CSV and PDF. The interface is available in Russian and English.
 
-**Install:** download `woodlab_v9.9.9.rbz` from [Releases](../../releases/latest), then in SketchUp go to *Extensions → Extension Manager → Install Extension* and pick the file. Requires SketchUp 2017 or newer. Works fully offline.
+**Install:** download [`woodlab_v9.9.9.rbz`](https://github.com/mrplbot/woodlab-sketchup/raw/main/dist/woodlab_v9.9.9.rbz), then in SketchUp go to *Extensions → Extension Manager → Install Extension* and pick the file. Requires SketchUp 2017 or newer. Works fully offline.
